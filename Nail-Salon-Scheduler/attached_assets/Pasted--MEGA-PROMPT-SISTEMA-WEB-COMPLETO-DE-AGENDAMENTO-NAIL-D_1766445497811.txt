@@ -1,0 +1,140 @@
+🧠 MEGA PROMPT — SISTEMA WEB COMPLETO DE AGENDAMENTO (NAIL DESIGN)
+Crie um sistema web completo para um estúdio de unhas (nail designer) usando HTML, CSS e JavaScript puro (SEM frameworks).
+O sistema deve ser 100% funcional, responsivo, organizado, com separação TOTAL entre:
+Site Público
+Área do Cliente
+Área do Administrador
+❗ NÃO utilizar Tidycal, Google Agenda ou serviços externos de agendamento.
+❗ Todo o processo deve acontecer dentro do próprio site.
+📁 ESTRUTURA OBRIGATÓRIA DO PROJETO
+Copiar código
+
+/project
+│── index.html              (site público)
+│── login-cliente.html
+│── login-admin.html
+│── cliente.html            (área do cliente)
+│── admin.html              (área administrativa)
+│── style.css
+│── script.js
+🔐 DADOS FIXOS DO SISTEMA
+ADMIN
+Email: kauannysousa.gt@gmail.com
+Senha: meuDeus01
+PIX (SINAL DE 50%)
+Chave Pix (fixa):
+Copiar código
+
+79fba454-0bbd-4a73-bde0-7aa0bea9b25f
+WHATSAPP (CONFIRMAÇÃO)
+Copiar código
+
+https://api.whatsapp.com/send/?phone=%2B5588921662155
+INSTAGRAM
+Copiar código
+
+https://www.instagram.com/studioglownaiils
+🌐 1) SITE PÚBLICO (index.html)
+Nome do estúdio: Studio Glow Nails
+Frase:
+“Agende seu horário online de forma rápida e prática 💅”
+Seções obrigatórias:
+Serviços (cards dinâmicos)
+Foto do procedimento
+Foto modelo (opcional)
+Nome do serviço
+Valor definido pelo admin
+Feedbacks (APENAS aprovados pelo admin)
+Localização (botão Google Maps)
+Botão flutuante WhatsApp
+Botão Instagram
+Botão “Agendar Horário” → login-cliente.html
+👤 2) LOGIN DO CLIENTE
+Cadastro e login simples via:
+Nome completo
+WhatsApp
+Após login → cliente.html
+Cliente NÃO pode acessar área admin
+📅 3) SISTEMA DE AGENDAMENTO (SEM TIDYCAL)
+Fluxo do agendamento:
+Cliente escolhe:
+Serviço
+Data
+Horário disponível
+Antes de confirmar, mostrar:
+✅ Valor total do procedimento
+✅ Valor do sinal (50%)
+✅ Chave Pix
+⏱ Temporizador de pagamento (ex: 10 minutos)
+Aviso obrigatório:
+“O agendamento só será confirmado após o pagamento do sinal.”
+💰 4) CONFIRMAÇÃO DE PAGAMENTO
+Após o cliente clicar em “Já fiz o pagamento”:
+➡️ Redirecionar automaticamente para WhatsApp com mensagem preenchida:
+Copiar código
+
+Olá! Fiz o pagamento do sinal do meu agendamento 💅
+
+Nome:
+Telefone:
+Procedimento:
+Data:
+Horário:
+
+Segue o comprovante em anexo 📸
+(O cliente deverá enviar a FOTO do comprovante)
+👩‍💼 5) ÁREA DO CLIENTE (cliente.html)
+Mostrar:
+Nome do cliente
+Agendamentos realizados
+Status: Pendente / Confirmado
+Botão:
+“Enviar comprovante no WhatsApp”
+Seção FEEDBACK:
+Campo de texto
+Botão “Enviar feedback”
+Mensagem:
+“Seu feedback será exibido após aprovação.”
+Botão “Sair”
+🔐 6) LOGIN ADMIN (login-admin.html)
+Login exclusivo com email e senha fixos
+Erro se dados inválidos
+Sucesso → admin.html
+🛠 7) ÁREA ADMIN (admin.html)
+O admin pode MEXER EM TUDO NO SITE
+A) SERVIÇOS
+Criar / editar / excluir serviços
+Upload de:
+Foto do procedimento (galeria)
+Foto modelo (galeria)
+Definir valores livremente
+Serviços atualizam automaticamente no site público
+B) AGENDAMENTOS
+Ver todos os agendamentos
+Ver status de pagamento
+Marcar como:
+Confirmado
+Cancelado
+C) CLIENTES
+Listar clientes
+Remover cliente
+D) FEEDBACKS
+Ver feedbacks enviados
+Aprovar → aparece no site público
+Excluir feedback
+E) SEGURANÇA
+Apenas admin logado acessa
+Botão “Sair”
+🔄 8) CONTROLE DE SESSÃO
+Usar localStorage
+Bloquear acesso direto:
+Cliente sem login → login-cliente.html
+Admin sem login → login-admin.html
+🎨 9) DESIGN
+Paleta: rosa, branco e detalhes elegantes
+Visual feminino, moderno e profissional
+Mobile first
+Botões grandes
+Bordas arredondadas
+Hover suave
+Cards bem espaçados

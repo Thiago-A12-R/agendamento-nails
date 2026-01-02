@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Feminine Palette: Pink, White, Gold Accents */
+  --font-sans: 'Montserrat', sans-serif;
+  --font-display: 'Great Vibes', cursive;
+
+  --background: 340 100% 99%; /* Very light pink/white */
+  --foreground: 340 10% 20%;   /* Dark grey-pink for text */
+
+  --primary: 340 60% 65%;      /* Soft Pink */
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 45 40% 96%;     /* Cream/Off-white */
+  --secondary-foreground: 340 10% 20%;
+
+  --muted: 340 20% 96%;
+  --muted-foreground: 340 10% 50%;
+
+  --accent: 43 74% 49%;        /* Gold */
+  --accent-foreground: 0 0% 100%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+
+  --border: 340 20% 90%;
+  --input: 340 20% 90%;
+  --ring: 340 60% 65%;
+  --radius: 1rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/20;
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans font-bold tracking-tight text-foreground;
+  }
+  
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gold {
+    color: hsl(var(--accent));
+  }
+  .bg-gold {
+    background-color: hsl(var(--accent));
+  }
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/50 shadow-lg;
+  }
+}
